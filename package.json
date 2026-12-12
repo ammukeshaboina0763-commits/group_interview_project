@@ -1,0 +1,29 @@
+{
+  "name": "hirepulse-scorecard-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HR & Recruitment - Structured Interview Scorecard & Hiring Pipeline (Pure JavaScript)",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.0",
+    "vite": "^6.3.5"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@^4.60.0"
+  }
+}
